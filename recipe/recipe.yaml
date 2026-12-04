@@ -1,5 +1,5 @@
 context:
-  version: "2.2.0"
+  version: "2.3.0"
 
 package:
   name: openspec
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/Fission-AI/OpenSpec/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 415c2f1b856b8cacb4aafc36ac3f422618595f0c4e72fe313870d0b8cbbc20ab
+  sha256: 841a29e62214ebed348f0cb54e23225f7bc547d54b0d3ca4706f30c5b6d5a59b
 
 build:
   script:
